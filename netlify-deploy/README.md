@@ -1,6 +1,6 @@
 # akshaypatswal.github.io
 
-My personal developer portfolio. Live at **https://akshaypatswal.github.io/**
+My personal developer portfolio. Live at ** https://beamish-tapioca-337909.netlify.app/#projects/**
 
 Built from scratch as a single self-contained HTML file — no framework, no build step, no bundler, no `node_modules`. Clone it and double-click `index.html` and it runs.
 
